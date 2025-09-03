@@ -16,3 +16,6 @@ git push origin "$BRANCH"
 git checkout master
 
 echo "✅ Rama $BRANCH creada, pusheada y regresaste a master"
+
+
+sleep 30
